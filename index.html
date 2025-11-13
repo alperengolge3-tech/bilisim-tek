@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bilişim Teknolojileri Dersi Notları</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; background-color: #f4f4f9; color: #333; }
+        header { background-color: #007bff; color: white; padding: 30px 20px; text-align: center; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        nav { background-color: #0056b3; padding: 10px 0; text-align: center; position: sticky; top: 0; z-index: 1000; }
+        nav a { color: white; text-decoration: none; margin: 0 15px; font-weight: 600; padding: 5px 10px; border-radius: 4px; transition: background-color 0.3s; }
+        nav a:hover { background-color: #004085; }
+        .container { width: 85%; margin: 20px auto; padding: 30px; background-color: white; box-shadow: 0 0 15px rgba(0,0,0,0.05); border-radius: 8px; }
+        section { padding: 40px 0; border-bottom: 1px solid #eee; }
+        section:last-child { border-bottom: none; }
+        h2 { color: #007bff; border-bottom: 2px solid #007bff; padding-bottom: 10px; margin-top: 0; }
+        h3 { color: #333; margin-top: 25px; }
+        ul, ol { line-height: 1.8; margin-bottom: 20px; }
+        .vurgu { background-color: #e9ecef; padding: 15px; border-left: 5px solid #007bff; margin: 15px 0; border-radius: 4px; }
+        .sinav-vurgu { background-color: #fff3cd; color: #856404; border: 2px solid #ffeeba; padding: 20px; margin: 20px 0; border-radius: 5px; }
+        footer { text-align: center; padding: 20px; background-color: #2c3e50; color: white; margin-top: 40px; font-size: 0.9em; }
+        .flex-row { display: flex; justify-content: space-between; flex-wrap: wrap; }
+        .col-half { flex: 0 0 48%; margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Bilişim Teknolojileri Dersi: Temel Kavramlar</h1>
+        <p>Slayt ve Notlardan Derlenmiştir.</p>
+    </header>
+
+    <nav>
+        <a href="#sinav-notlari">Sınavda Çıkar!</a>
+        <a href="#tanimlar">Tanımlar & Temeller</a>
+        <a href="#bilgisayar">Bilgisayar ve Türleri</a>
+        <a href="#donanim">Donanım & Yazılım</a>
+        <a href="#algoritma">Algoritma & Akış Şeması</a>
+        <a href="#robotik">Robotik & Yapay Zeka</a>
+    </nav>
+
+    <div class="container">
+
+        <section id="sinav-notlari">
+            <h2 id="sinav-notlari">⭐ SINAVDA ÇIKAR! Önemli Bilgiler ve Ayrım Noktaları</h2>
+            <div class="sinav-vurgu">
+                <h3>Kesin Bilinmesi Gerekenler:</h3>
+                <ul>
+                    <li><strong>Bilişim Teknolojileri Tanımı:</strong> Bilginin elde edilmesi, işlenmesi, depolanması ve ağ ile aktarılmasını sağlayan tüm teknolojilerdir.</li>
+                    <li><strong>Algoritma Tanımı:</strong> Bir problemi çözmek veya bir amaca ulaşmak için izlenen **sıralı adımların** tümüdür.</li>
+                    <li><strong>Donanım vs. Yazılım:</strong> Donanım bilgisayarın **mekanik/fiziksel** parçalarıdır (fare, bellek, işlemci). Yazılım ise donanıma ne yapması gerektiğini söyleyen **komutlar dizisidir**.</li>
+                    <li><strong>RAM vs. ROM (Sabit Disk):</strong> RAM **geçici depolama** (elektrik kesilince silinir), ROM (Sabit Disk) ise **kalıcı depolama** sağlar.</li>
+                    <li><strong>Bilgisayar Tarihi (Kronoloji):</strong> Tarihleri bilmek şart değil, ancak **kronolojik sıra önemlidir**. (Abaküs > Pascalline > Leibniz Çarkı > Mark I > ENIAC > EDVAC gibi.)</li>
+                    <li><strong>ENIAC vs. EDVAC:</strong> ENIAC ilk tam elektronik PC (Onlu sistem). EDVAC ise **ikili sistemi (Binary)** kullanan ilk tam elektronik PC'dir.</li>
+                    <li><strong>Robot ve Makine Farkı:</strong> Her robot makinadır, ama her makine robot değildir. Robot olması için 4 kritere ihtiyacı vardır.</li>
+                </ul>
+            </div>
+            <div class="sinav-vurgu">
+                <h3>Detaylar ve Ayırıcı Bilgiler:</h3>
+                <ul>
+                    <li><strong>BİT’in Kapsamı:</strong> Kriptografi, Bulut Bilişim, Büyük Veri, Algoritmalar, Sinir Ağları gibi konuları içerir.</li>
+                    <li><strong>BİD Alt Boyutları:</strong> Algoritmik Düşünme, Ayrıştırma, Genelleyebilme, Soyutlayabilme, Değerlendirme ve Sentez'dir.</li>
+                    <li><strong>Akış Diyagramı:</strong> Algoritmanın **sembollerle** ifade edilmiş halidir. Koşul ifadesi için **Baklava/Dörtgen** kullanılır.</li>
+                    <li><strong>Robot Olma Kriterleri (4 Şart):</strong> Enerji Kaynağı, Mekanik Aksam, Algılama (Sensör), Programlanabilirlik.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="tanimlar">
+            <h2 id="tanimlar">1. Bilişim Teknolojileri (BİT) Tanımı ve Temelleri 💡</h2>
+            
+            <div class="vurgu">
+                <p><strong>Bilişim Teknolojileri (BİT):</strong> Bilginin **toplanmasını, işlemesini, depolanmasını**, ağlar aracılığı ile bir yerden bir yere **iletilmesini** sağlayan iletişim ve bilgisayar teknolojilerini kapsayan bütün teknolojilerin genel adıdır.</p>
+            </div>
+
+            <p><strong>Bilişim:</strong> **Bilgi** ve **İletişimin** kısaltmasıdır. **Teknoloji** ise insan hayatını kolaylaştırmak için sistematik bir şekilde oluşturulmuş araçlar bütünüdür.</p>
+            
+            <h3>Bilişim Teknolojilerinin Kapsadığı Alanlar (Bilgisayar Bilimi)</h3>
+            <p>Bilgisayar Bilimi; Algoritmalar, Kriptografi, Bulut Bilişim, Büyük veri ve Sinir Ağları gibi konuları içerir.</p>
+            <ul>
+                <li><strong>Algoritmalar:</strong> Bir problemi çözmek için uygulanan/yapılan **sıralı adımların** bütünüdür.</li>
+                <li><strong>Kriptografi:</strong> Şifreleme Bilimi olarak bilinir.</li>
+                <li><strong>Bulut Bilişim:</strong> Verilerin sanal ya da dijital ortamda saklanmasıdır.</li>
+                <li><strong>Büyük Veri:</strong> Milyarlarca kullanıcısı olan sosyal medyaların toplanan veri yükü (Facebook, Google).</li>
+            </ul>
+
+            <h3>Bilgi İşlemsel Düşünme (BİD)</h3>
+            <p>Problem çözme becerisi, bilgi işlemsel düşünmeye dayanır. BİD; bir problemi ya da durumu **bilgisayarın temel bileşenleri/işlemlerini kullanarak çözme** işlemidir.</p>
+            
+            <div class="flex-row">
+                <div class="col-half">
+                    <h4>BİD Alt Boyutları</h4>
+                    <p>Bu beceriler; Algoritmik düşünme, Ayrıştırma, Genelleyebilme, Soyutlayabilme, Değerlendirme ve sentezdir.</p>
+                    <ul>
+                        <li><strong>Ayrıştırma Becerisi:</strong> Ürünleri ya da sistemleri oluşturan bileşenleri daha küçük parçalara ayırarak düşünme.</li>
+                        <li><strong>Soyutlama Becerisi:</strong> Sadece ihtiyacımız olan verilerin ön plana çıkarılıp geriye kalan verilerin es geçilmesidir (Örn: Metro haritası).</li>
+                    </ul>
+                </div>
+                <div class="col-half">
+                    <h4>BİD Geliştirme Yaklaşımları</h4>
+                    <ul>
+                        <li>Bilgisayarsız uygulamalar ile geliştirilebilir.</li>
+                        <li>Robot Programlama (Lego Mindstorm, Mbot, Arduino).</li>
+                        <li>Blok Temelli Programlama (Scratch, Code.org).</li>
+                        <li>Metin Temelli Programlama (C++, Java, Python).</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="bilgisayar">
+            <h2 id="bilgisayar">2. Bilgisayar Tanımı ve Türleri 🖥️</h2>
+            <div class="vurgu">
+                <p><strong>Bilgisayar:</strong> Girilen verileri algoritmik temelde işleyen, analiz eden, depolayabilen ve istenildiğinde geri getiren, donanımsal ve yazılımsal elektronik cihazdır.</p>
+            </div>
+
+            <h3>Bilgisayarın Çalışma Döngüsü (Temel Terimler)</h3>
+            <p>Bilgisayarın çalışma adımları: Giriş, İşlem, Bellek, Çıktı.</p>
+            <ol>
+                <li><strong>Giriş:</strong> Kişi veya bilgisayar tarafından girilen verilerdir (klavye ile yazmak, mikrofon ile konuşmak).</li>
+                <li><strong>İşlem:</strong> Verilerin amaçlar doğrultusunda işlem basamaklarından geçmesi.</li>
+                <li><strong>Bellek:</strong> Verilerin depolandığı yerdir.</li>
+                <li><strong>Çıkış:</strong> İşlenip üretilen verinin ekran, yazıcı, hoparlör gibi birimlerden çıkmasıdır.</li>
+            </ol>
+
+            <h3>Bilgisayar Türleri (Boyutlarına Göre)</h3>
+            <p>Bilgisayarlar; Süper Bilgisayarlar, Anaçatı Bilgisayarlar ve Kişisel Bilgisayarlar olmak üzere üç türde ele alınabilir.</p>
+            <ul>
+                <li><strong>Anaçatı (Mainframe) Bilgisayarlar:</strong> Milyonlarca kullanıcıya eş zamanlı olarak farklı hizmetler verebilen, güçlü ve pahalı bilgisayarlardır (Örn: Uygulamaların depolanması).</li>
+                <li><strong>Süper Bilgisayarlar:</strong> Yoğun işlemcilerle devasa veri yükünü depolamak ve analiz etmek için kullanılır (Örn: CERN deneyleri). Saniyede yüzlerce trilyon işlem yaparlar.</li>
+                <li><strong>Kişisel Bilgisayarlar (PC):</strong> Herhangi bir uzmana ihtiyaç duymadan kişilerin kendi başına kullanabileceği türdür. Dünya Çapında Ağ (**W**orld **W**ide **W**eb) ile erişebilirler.</li>
+                <li><strong>Kuantum Bilgisayarlar:</strong> Kuantum fiziği ile hesaplamaları yapma kapasitesine sahip bilgisayarlardır.</li>
+            </ul>
+
+            <h3>Bilgisayar Tarihçesi (Kronolojik Önemli Adımlar)</h3>
+            <p>Bilgisayar fikri ilk defa İngiliz **Charles Babbage** tarafından ortaya atılmıştır.</p>
+            <ol>
+                <li>**Abaküs:** Hesap işlemlerinde kullanıldığı için ilk bilgisayar olarak nitelendirilebilir.</li>
+                <li>**Pascalline (1642):** İlk hesap makinesi, sadece toplama ve çıkarma yapar.</li>
+                <li>**Leibniz Çarkı (1671):** Pascalline'ı geliştirerek 4 işlem ve karekök yapabilir.</li>
+                <li>**Mark I (1937):** Yarı mekanik PC. Trigonometri ve logaritma işlemleri yapabilir.</li>
+                <li>**ENIAC (1945):** Elektrikle çalışan ve elektronik veri işleyebilen **ilk tam elektronik bilgisayardır** (Onlu taban kullanır).</li>
+                <li>**EDVAC:** ENIAC'tan farkı **ikilik taban (Binary)** kullanmasıdır.</li>
+            </ol>
+        </section>
+
+        <section id="donanim">
+            <h2 id="donanim">3. Donanım ve Yazılım Kavramları 💾</h2>
+
+            <h3>Donanım (Hardware)</h3>
+            <p>Bilgisayarın **mekanik parçalarıdır** (fare, kasa, bellek, işlemci, vb.). Donanımlar İç ve Dış donanım olarak ikiye ayrılır.</p>
+
+            <h4>İç Donanım Birimleri (Dahili Bellek)</h4>
+            <ul>
+                <li>**Anakart:** Üzerinde slotlar bulunan ve diğer tüm parçaları birleştiren en önemli parçadır.</li>
+                <li>**İşlemci:** Bilgisayarın çalışmasını sağlayan komutları tek tek işleyen birimdir.</li>
+                <li>**RAM (Random Access Memory):** Verileri **geçici olarak** hafızada tutan iç donanım aracıdır.</li>
+                <li>**ROM (Sabit Disk):** Verileri **kalıcı olarak** saklayan veri aracıdır. SSD (yazılım temelli) ve HDD (plak mantığı) olmak üzere iki çeşidi vardır.</li>
+                <li>**Ekran Kartı:** Bilgisayarın oluşturduğu bilgiyi monitöre ileten parçadır.</li>
+            </ul>
+
+            <h4>Dış Donanım Birimleri (Harici)</h4>
+            <ul>
+                <li><strong>Tarayıcı (Scanner):</strong> Fiziksel dökümanı elektronik ortama taşır.</li>
+                <li><strong>Yazıcı (Printer):</strong> Elektronik ortamdaki veriyi fiziksel dökümana taşır.</li>
+                <li><strong>CD/DVD:</strong> Veri depolamaya yarar. DVD, CD'ye göre daha fazla veri depolama kapasitesine sahiptir.</li>
+                <li><strong>Fare (Mouse):</strong> Klavye ile yapılabilen her şey yapılabildiği için daha geç icat edilmiştir.</li>
+            </ul>
+            
+            <hr>
+
+            <h3>Yazılım (Software)</h3>
+            <p>Bilgisayara verilen işlemleri yapması için verilen **komutlar dizisidir**. Örnek yazılım dilleri: Python, JavaScript, Java, C++, C#.</p>
+            <p><strong>Masaüstü Yayıncılık (DTP):</strong> Kitap, dergi gibi yayınları, bilgisayar ve yazılım ile yayına hazırlama ve sunma işlemidir.</p>
+        </section>
+
+        <section id="algoritma">
+            <h2 id="algoritma">4. Algoritma ve Akış Şeması 🗺️</h2>
+
+            <div class="vurgu">
+                <p><strong>Algoritma:</strong> Bir sorunu çözebilmek için gerekli olan **sıralı mantıksal adımların** tümüdür.</p>
+            </div>
+            
+            <h3>İyi Bir Algoritmada Olması Gerekenler</h3>
+            <ul>
+                <li>**Başla** komutu ile başlar, **Bitir** komutu ile biter.</li>
+                <li>İfadeler **açık ve net** olmalı, kişiden kişiye göre değişmemeli.</li>
+                <li>Mümkün olduğunca **kısa** olmalı.</li>
+                <li>Akıl ve mantık çerçevesinde olmalıdır.</li>
+            </ul>
+            
+            <p>Kodlamaya giden yol: **Algoritma** → **Akış Diyagramı/Şeması** → **Yazılım**</p>
+
+            <h3>Akış Diyagramı (FlowChart)</h3>
+            <p>Algoritmayı oluşturan adımların **simge ve sembollerle** ifade edilmiş halidir.</p>
+            
+            <div class="flex-row">
+                <div class="col-half">
+                    <h4>Temel Akış Şeması Sembolleri</h4>
+                    <ul>
+                        <li>**Elips/Oval:** Başla ve Bitir komutu için kullanılır.</li>
+                        <li>**Paralel Kenar:** Bilgisayara veri girişi yapılırken kullanılır (Oku).</li>
+                        <li>**Dikdörtgen:** Matematiksel işlemler ve günlük hayatta yapılan hareketleri temsil eder.</li>
+                    </ul>
+                </div>
+                <div class="col-half">
+                    <h4>Koşul ve Çıktı Sembolleri</h4>
+                    <ul>
+                        <li>**Baklava/Dörtgen:** Koşul, **Eğer (If)** ve karşılaştırma ifadesinde kullanılır.</li>
+                        <li>**Dalgalı Dikdörtgen:** Ekrana bir şey yazdırmak/göstermek için kullanılır (Çıktı).</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="robotik">
+            <h2 id="robotik">5. Robotik ve Yapay Zeka (YZ) 🤖</h2>
+            
+            <div class="vurgu">
+                <p><strong>Robot:</strong> İnsanların hayatını kolaylaştıran, etrafındaki değişimleri **sensörler** yardımıyla algılayabilen ve **programlanabilir** cihazlardır. Robotik ise bir bilimdir.</p>
+                <p>Robot kelimesi Çekçe'de **"Robota" (Ağır İş)** anlamına gelir ve ilk kez **Karel Capek** tarafından 1920’lerde tiyatro yazarı olarak kullanılmıştır.</p>
+            </div>
+            
+            <h3>Bir Nesnenin Robot Olma Kriterleri (4 Şart)</h3>
+            <p>Bir nesnenin robot olarak nitelendirilmesi için bu 4 şartı sağlaması gerekir. Hepsini sağlamıyorsa o bir **makinadır**.</p>
+            <ol>
+                <li>**Mekanik Aksamın Olması (Hareket edebilme).**</li>
+                <li>**Güç Kaynağı Olması** (Pil, akü, vb.).</li>
+                <li>**Algılama/Hissetme (Sensör):** Ortamdaki değişimleri algılayabilen elektronik cihazlardır.</li>
+                <li>**Programlanabilir Olması:** Karşılaştığı durumda ne yapması gerektiğini kod yoluyla aktarma.</li>
+            </ol>
+            
+            <h3>Yapay Zeka (YZ) ve Robot Farkı</h3>
+            <ul>
+                <li><strong>Yapay Zeka (AI):</strong> Kaynakları inceleyerek kendi kendine öğrenebilen, problem çözebilen ve en uygun çözümü seçebilen teknolojilerdir.</li>
+                <li>**Fark:** Yapay Zeka (Yazılım/Algoritma) > Robot (Fiziksel Varlık) > Makine. **Her robot makinadır, ama her makine robot değildir.**</li>
+                <li>Uzay robotlarının genel adı **Robonaut**'tur.</li>
+            </ul>
+
+            <h3>BİT Araçlarından Örnekler</h3>
+            <p>Bilişim Teknolojileri Araçları arasında **Akıllı TV** (Bilişimsel cihazdır), **Otonom** (kendi kendine işleyebilen/ilerleyen) **arabalar**, **GPS** (Küresel Konumlama Sistemi) ve **Uluslararası Uzay İstasyonu (ISS)** yer alır.</p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>Bilişim Teknolojileri Dersi Notları | Hazırlayan: [Adınızı Buraya Yazınız]</p>
+    </footer>
+
+</body>
+</html>
